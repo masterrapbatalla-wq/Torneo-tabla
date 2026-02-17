@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>M.R.B Sistema de Eliminatorias</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>🏆 M.R.B Sistema de Eliminatorias</h1>
+
+<div class="container">
+
+<p>Introduce 16 nombres (uno por línea)</p>
+
+<textarea id="names"></textarea><br>
+
+<button class="random" onclick="generate()">Aleatorizar y Llenar</button>
+
+<button class="clear" onclick="clearAll()">Limpiar</button>
+
+<div class="bracket">
+
+<div class="round">
+
+<h3>Octavos</h3>
+
+<div id="r16"></div>
+
+</div>
+
+<div class="round">
+
+<h3>Cuartos</h3>
+
+<div id="r8"></div>
+
+</div>
+
+<div class="round">
+
+<h3>Semifinal</h3>
+
+<div id="r4"></div>
+
+</div>
+
+<div class="round">
+
+<h3>Final</h3>
+
+<div id="r2"></div>
+
+</div>
+
+<div class="round">
+
+<h3>Campeón</h3>
+
+<div id="winner"></div>
+
+</div>
